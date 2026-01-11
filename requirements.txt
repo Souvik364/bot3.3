@@ -1,0 +1,8 @@
+aiogram>=3.0
+aiohttp
+gspread
+oauth2client
+qrcode
+pillow
+python-dotenv
+pydantic-settings
